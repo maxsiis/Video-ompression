@@ -1,0 +1,12 @@
+import { ICommandExex } from "../../executor/command.types";
+
+export interface IFfmpegInput{
+    width:number;
+    height:number;
+    path:string;
+    name:string;
+}
+
+export interface ICommandExecFfmpeg extends ICommandExex{
+    output:string
+}
